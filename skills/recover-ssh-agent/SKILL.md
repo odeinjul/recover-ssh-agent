@@ -1,6 +1,6 @@
 ---
 name: recover-ssh-agent
-description: Find and reuse a working forwarded SSH agent for GitHub operations after VS Code Remote SSH, ssh -A, Codex resume, or terminal/session restart loses SSH_AUTH_SOCK. Use when git push/fetch/pull or ssh -T git@github.com fails with publickey errors even though the user has SSH keys on their local machine, or when Codex needs to recover a valid ssh-agent socket on a remote host.
+description: "Find and reuse a working forwarded SSH agent for GitHub operations after VS Code Remote SSH, ssh -A, Codex resume, or terminal/session restart loses SSH_AUTH_SOCK. Use when git push/fetch/pull or ssh -T git@github.com fails with publickey errors even though the user has SSH keys on their local machine, or when Codex needs to recover a valid ssh-agent socket on a remote host."
 ---
 
 # Recover SSH Agent
