@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recover SSH Agent"
+  short_description: "Find and reuse forwarded SSH agents"
+  default_prompt: "Use $recover-ssh-agent to find a working forwarded SSH agent and retry GitHub SSH operations."
